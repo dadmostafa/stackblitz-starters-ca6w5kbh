@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>ABC FITNESS Studio - About Us</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="header-nav">
+        <a href="index.html" class="logo-link">
+          <img src="assets/Client2_LogoPalette2_155EBC.png" alt="ABC Fitness Studio Logo" class="header-logo" />
+        </a>
+        <h1 class="page-title">About Us</h1>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html" aria-current="page">About Us</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about-section">
+        <h2 class="section-title">About Us</h2>
+        <p class="about-text">
+          We embarked on our journey as ABC Fitness Studio, a local fitness haven specializing in a diverse range of classes, including yoga, Pilates, and Zumba, all geared toward promoting a healthy and active lifestyle. With a commitment to well-being, we aim to provide our community with a welcoming space for physical and mental wellness. We are more than a gym; we are a community dedicated to helping you achieve a balanced and active life.
+        </p>
+      </section>
+
+      <section class="hours-section">
+        <h2 class="section-title">Business Hours</h2>
+        <table class="hours-table">
+          <tr>
+            <th>Days</th>
+            <th>Hours</th>
+          </tr>
+          <tr>
+            <td>Monday - Friday</td>
+            <td>6 a.m. to 8 p.m.</td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>8 a.m. to 6 p.m.</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>Closed</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="contact-section">
+        <h2 class="section-title">Contact Us</h2>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+          <div class="form-group">
+            <label for="feedback">Feedback/Order Information:</label>
+            <textarea id="feedback" name="feedback" required></textarea>
+          </div>
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="customOrder" name="customOrder" />
+            <label for="customOrder">Custom Order</label>
+          </div>
+          <div class="form-buttons">
+            <button type="submit" class="submit-btn">Submit</button>
+            <button type="reset" class="clear-btn">Clear Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="newsletter-section">
+          <h3>Sign up for our Newsletter</h3>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="subscribe-btn">Subscribe</button>
+          </form>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-icon">
+            <img src="assets/facebook.svg" alt="Facebook" />
+          </a>
+          <a href="#" class="social-icon">
+            <img src="assets/instagram.svg" alt="Instagram" />
+          </a>
+          <a href="#" class="social-icon">
+            <img src="assets/youtube.svg" alt="YouTube" />
+          </a>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
